@@ -1,10 +1,8 @@
-# [TEMPLATE] ETIB abc PoC
-
-*Please change "abc" and all bold things below to reflect your PoC project.*
+# ETIB assimp PoC
 
 ## Introduction
 
-This repository aims to experiment with the **abc** thing, which is a popular C++ **thing** for **making somehting incredible**. The goal is to explore its features, capabilities, and potential use cases in various applications.
+This repository aims to experiment with the **assimp** library, which is a popular C++ library for importing and exporting various 3D model formats. The goal is to explore its features, capabilities, and potential use cases in various applications.
 
 > **Note:** This is a proof of concept (PoC) project and is not intended for production use. So after this PoC done, it will be archived.
 
@@ -14,16 +12,17 @@ Please refer to the [REPORT.md](REPORT.md) file for a detailed log of the develo
 
 ### Features
 
-- **abc** file format support
-- Change the world
-- ...
+- Support for various file formats (beyond .obj)
+- Material and texture handling
+- Animation support
+- Ease of integration into existing projects
+- Documentation and community support
 
 ### Performance
 
-- Speed
+- Loading speed
 - Memory usage
-- ...
-
+- Scalability with large models
 
 ### Usability
 
@@ -51,5 +50,5 @@ To run the compiled project, navigate to the `build/` directory and execute the 
 
 ```bash
 cd build
-./my-poc        # Replace 'my-poc' with the actual binary name
+./assimp-poc        # Replace 'assimp-poc' with the actual binary name
 ```
