@@ -1,0 +1,3 @@
+[submodule "usecases/cryptek-sponza/Sponza"]
+	path = usecases/cryptek-sponza/Sponza
+	url = https://github.com/jimmiebergmann/Sponza
