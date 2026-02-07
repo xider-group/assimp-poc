@@ -1,0 +1,5 @@
+Memory used to load model: 19398656 KB (18944.000000 MB)
+Loaded model 'models/tutorial_example.obj' in 201 ms.
+Processed model data memory usage: 0 KB (0.000000 MB)
+Processed model data in 4 ms.
+Total mesh vertex count: 3566

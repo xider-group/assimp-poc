@@ -1,0 +1,5 @@
+Memory used to load model: 83722240 KB (81760.000000 MB)
+Loaded model 'models/sponza.obj' in 1179 ms.
+Processed model data memory usage: 0 KB (0.000000 MB)
+Processed model data in 251 ms.
+Total mesh vertex count: 161238
