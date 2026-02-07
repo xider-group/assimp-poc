@@ -1,6 +1,6 @@
 /*
 ** ETIB PROJECT, 2026
-** tinyobjloader-poc
+** assimp-poc
 ** File description:
 ** App
 */
@@ -11,6 +11,10 @@
 
 #include <sys/resource.h>
 
+#include <assimp/Importer.hpp>
+#include <assimp/scene.h>
+#include <assimp/postprocess.h>
+
 class App : public etib::AApp
 {
 public:
@@ -20,6 +24,9 @@ public:
     void loadModel() override;
 
     void debug(const std::string &message, bool enableRuntimeLog = false);
+
+    void processMesh(aiMesh *mesh, const aiScene *scene, std::unordered_map<Vertex, uint32_t> &uniqueVertices);
+    void processNode(aiNode *node, const aiScene *scene, std::unordered_map<Vertex, uint32_t> &uniqueVertices);
 
     private:
         std::string _debugMessage;
